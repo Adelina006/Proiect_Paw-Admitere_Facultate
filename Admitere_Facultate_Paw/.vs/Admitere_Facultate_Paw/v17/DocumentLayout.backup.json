@@ -1,0 +1,444 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formspecializari2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formspecializari2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formmeniuprincipal2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formmeniuprincipal2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|c:\\users\\padel\\desktop\\admitere_facultate_paw\\admitere_facultate_paw\\formeditdosar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formeditdosar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formeditcandidat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formeditcandidat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formdosare2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formdosare2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formcandidati2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formcandidati2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formafisareintegrala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formafisareintegrala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formadaugaspecializare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formadaugaspecializare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formadaugaspecializare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formadaugaspecializare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\repos\\specializarerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\repos\\specializarerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\repos\\dosarrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\repos\\dosarrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\repos\\candidatrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\repos\\candidatrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\repos\\afisarerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\repos\\afisarerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|c:\\users\\padel\\desktop\\admitere_facultate_paw\\admitere_facultate_paw\\models\\statusdosar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\models\\statusdosar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|c:\\users\\padel\\desktop\\admitere_facultate_paw\\admitere_facultate_paw\\models\\specializare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\models\\specializare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|c:\\users\\padel\\desktop\\admitere_facultate_paw\\admitere_facultate_paw\\models\\dosar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\models\\dosar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|c:\\users\\padel\\desktop\\admitere_facultate_paw\\admitere_facultate_paw\\models\\candidat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\models\\candidat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|c:\\users\\padel\\desktop\\admitere_facultate_paw\\admitere_facultate_paw\\models\\afisareintegrala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\models\\afisareintegrala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formspecializari2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formspecializari2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formafisareintegrala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formafisareintegrala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formeditcandidat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formeditcandidat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formeditdosar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formeditdosar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formdosare2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formdosare2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formcandidati2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formcandidati2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\admitere_facultate_paw\\formmeniuprincipal2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3563061F-FE9A-4B3D-9CC1-90F16B6D0288}|Admitere_Facultate_Paw\\Admitere_Facultate_Paw.csproj|solutionrelative:admitere_facultate_paw\\formmeniuprincipal2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormDosare2.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormDosare2.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormDosare2.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormDosare2.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormDosare2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:42:19.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormEditCandidat.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormEditCandidat.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormEditCandidat.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormEditCandidat.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormEditCandidat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:57:35.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormEditDosar.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormEditDosar.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormEditDosar.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormEditDosar.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormEditDosar.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAgwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:56:47.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormMeniuPrincipal2.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormMeniuPrincipal2.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormMeniuPrincipal2.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormMeniuPrincipal2.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormMeniuPrincipal2.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:41:48.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormSpecializari2.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormSpecializari2.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormSpecializari2.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormSpecializari2.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormSpecializari2.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAwwEoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:53:59.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormCandidati2.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormCandidati2.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormCandidati2.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormCandidati2.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormCandidati2.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAwwGgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:53:14.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormAfisareIntegrala.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormAfisareIntegrala.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormAfisareIntegrala.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormAfisareIntegrala.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormAfisareIntegrala.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:58:29.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormAdaugaSpecializare.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormAdaugaSpecializare.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormAdaugaSpecializare.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormAdaugaSpecializare.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormAdaugaSpecializare.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:58:04.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormAdaugaSpecializare.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormAdaugaSpecializare.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormAdaugaSpecializare.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormAdaugaSpecializare.cs [Design]",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormAdaugaSpecializare.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:58:01.232Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SpecializareRepo.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Repos\\SpecializareRepo.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\Repos\\SpecializareRepo.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Repos\\SpecializareRepo.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\Repos\\SpecializareRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:40:51.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DosarRepo.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Repos\\DosarRepo.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\Repos\\DosarRepo.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Repos\\DosarRepo.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\Repos\\DosarRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:39:48.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CandidatRepo.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Repos\\CandidatRepo.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\Repos\\CandidatRepo.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Repos\\CandidatRepo.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\Repos\\CandidatRepo.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAkwGQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:34:02.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AfisareRepo.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Repos\\AfisareRepo.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\Repos\\AfisareRepo.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Repos\\AfisareRepo.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\Repos\\AfisareRepo.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwCQAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:26:39.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StatusDosar.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Models\\StatusDosar.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\Models\\StatusDosar.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Models\\StatusDosar.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\Models\\StatusDosar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T16:29:39.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Specializare.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Models\\Specializare.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\Models\\Specializare.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Models\\Specializare.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\Models\\Specializare.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T16:29:35.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Dosar.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Models\\Dosar.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\Models\\Dosar.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Models\\Dosar.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\Models\\Dosar.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T16:29:31.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Candidat.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Models\\Candidat.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\Models\\Candidat.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Models\\Candidat.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\Models\\Candidat.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T16:29:28.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AfisareIntegrala.cs",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Models\\AfisareIntegrala.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\Models\\AfisareIntegrala.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\Models\\AfisareIntegrala.cs",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\Models\\AfisareIntegrala.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T16:29:24.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormSpecializari2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormSpecializari2.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormSpecializari2.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormSpecializari2.cs [Design]",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormSpecializari2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:53:55.767Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormAfisareIntegrala.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormAfisareIntegrala.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormAfisareIntegrala.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormAfisareIntegrala.cs [Design]",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormAfisareIntegrala.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:58:26.337Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FormEditCandidat.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormEditCandidat.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormEditCandidat.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormEditCandidat.cs [Design]",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormEditCandidat.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:57:33.267Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormEditDosar.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormEditDosar.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormEditDosar.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormEditDosar.cs [Design]",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormEditDosar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:56:43.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FormDosare2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormDosare2.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormDosare2.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormDosare2.cs [Design]",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormDosare2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:42:16.083Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FormCandidati2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormCandidati2.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormCandidati2.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormCandidati2.cs [Design]",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormCandidati2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:53:09.046Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FormMeniuPrincipal2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormMeniuPrincipal2.cs",
+              "RelativeDocumentMoniker": "Admitere_Facultate_Paw\\FormMeniuPrincipal2.cs",
+              "ToolTip": "C:\\Users\\padel\\Desktop\\Admitere_Facultate_Paw\\Admitere_Facultate_Paw\\FormMeniuPrincipal2.cs [Design]",
+              "RelativeToolTip": "Admitere_Facultate_Paw\\FormMeniuPrincipal2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:41:44.596Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
